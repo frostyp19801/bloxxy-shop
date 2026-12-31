@@ -1,0 +1,8 @@
+# Only for running the shop on your own computer (npm run cf:dev).
+# Copy this file to .dev.vars and fill it in. Never commit .dev.vars.
+# The live site does not read this file: its secrets are set in the Cloudflare
+# dashboard (see DEPLOY.md).
+OWNER_EMAIL=you@example.com
+ADMIN_SECRET_KEY=at-least-12-characters
+GMAIL_USER=yourname@gmail.com
+GMAIL_APP_PASSWORD=xxxxxxxxxxxxxxxx

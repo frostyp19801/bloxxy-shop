@@ -1,0 +1,14 @@
+node_modules
+dist
+.DS_Store
+
+# Secrets: never commit these
+.env
+.env.local
+.env.*.local
+.dev.vars*
+!.dev.vars.example
+
+# Cloudflare's local data, and the packaged project
+.wrangler
+*.zip
