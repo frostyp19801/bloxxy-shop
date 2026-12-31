@@ -15,7 +15,7 @@
     {
       "binding": "DB",
       "database_name": "bloxxy-shop-db",
-      "database_id": "f3bf0299-b6f5-457f-b82f-0d68f2f3f596",
+      "database_id": "f3fb0299-b6f5-457f-b82f-0d68f2f3f596",
       "migrations_dir": "migrations"
     }
   ],
