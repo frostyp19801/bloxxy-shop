@@ -5,30 +5,28 @@
   "compatibility_date": "2026-11-01",
   "workers_dev": true,
 
-  // The website. Files are served for free; only /api/* runs the Worker.
   "assets": {
     "directory": "./dist",
     "not_found_handling": "single-page-application",
     "run_worker_first": ["/api/*"]
   },
 
-  // Your existing D1 database. Replace the ID with yours: Cloudflare dashboard,
-  // Storage & databases, D1, bloxxy-shop-db, "Database ID". It is not a password.
   "d1_databases": [
     {
       "binding": "DB",
       "database_name": "bloxxy-shop-db",
-      "database_id": "PASTE_YOUR_D1_DATABASE_ID_HERE",
+      "database_id": "f3bf0299-b6f5-457f-b82f-0d68f2f3f596",
       "migrations_dir": "migrations"
     }
   ],
 
-  // Daily clean-up of expired sessions.
-  "triggers": { "crons": ["17 21 * * *"] },
+  "triggers": {
+    "crons": ["17 21 * * *"]
+  },
 
-  // Lets you read errors in the dashboard, under the Worker's Logs.
-  "observability": { "enabled": true },
+  "observability": {
+    "enabled": true
+  },
 
-  // Never remove variables that were added in the dashboard.
   "keep_vars": true
 }
